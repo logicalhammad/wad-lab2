@@ -1,4 +1,8 @@
-# Lab 2 Practice Task
+# Lab 2 Practice Task (Group Assignment, Marked)
+
+Follow this link for a guide on how to use git and github as discussed in lab.
+
+link: [https://github.com/logicalhammad/wad-lab2](https://github.com/logicalhammad/wad-lab2)
 
 ## GitHub Collaboration + CSS Practice
 
